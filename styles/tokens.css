@@ -1,0 +1,53 @@
+:root {
+  --color-primary: #FF4A1C;
+  --color-primary-hover: #E03B10; /* same as hungersgrowth.com --primary-hover */
+  --color-primary-soft: rgba(255, 74, 28, 0.12);
+  --color-dark: #0a0a0a;
+  --color-dark-2: #121212;
+  --color-dark-3: #161616;
+  --color-light: #f5f5f0;
+  --color-text: #1a1a1a;
+  --color-text-muted: #666666;
+  --color-text-soft: rgba(255, 255, 255, 0.72);
+
+  --font-display: var(--font-poppins), system-ui, sans-serif;
+  --font-body: var(--font-poppins), system-ui, sans-serif;
+  --font-accent: var(--font-poppins), system-ui, sans-serif;
+
+  --radius-card: 12px;
+  --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.3);
+
+  --transition-fast: 0.2s ease;
+  --transition-slow: 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  /* Shadcn HSL variables (Dark theme default) */
+  --background: 0 0% 3.9%;
+  --foreground: 0 0% 98%;
+  --card: 0 0% 3.9%;
+  --card-foreground: 0 0% 98%;
+  --popover: 0 0% 3.9%;
+  --popover-foreground: 0 0% 98%;
+  --primary: 12 100% 55%;
+  --primary-hover: 12 87% 47%;
+  --primary-foreground: 0 0% 98%;
+  --secondary: 0 0% 14.9%;
+  --secondary-foreground: 0 0% 98%;
+  --muted: 0 0% 14.9%;
+  --muted-foreground: 0 0% 63.9%;
+  --accent: 0 0% 14.9%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 0 0% 14.9%;
+  --input: 0 0% 14.9%;
+  --ring: 12 100% 55%;
+  --radius: 0.5rem;
+  --sidebar-background: 240 5.9% 10%;
+  --sidebar-foreground: 240 4.8% 95.9%;
+  --sidebar-primary: 224.3 76.3% 48%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 240 3.7% 15.9%;
+  --sidebar-accent-foreground: 240 4.8% 95.9%;
+  --sidebar-border: 240 3.7% 15.9%;
+  --sidebar-ring: 217.2 91.2% 59.8%;
+}

@@ -1,0 +1,21 @@
+@layer components {
+  .surface-card {
+    background: var(--color-dark-2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+  }
+  .surface-panel {
+    background: var(--color-dark-2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+  }
+  .card-hover {
+    transition:
+      border-color var(--transition-fast),
+      background-color var(--transition-fast);
+  }
+  .card-hover:hover {
+    border-color: rgba(255, 255, 255, 0.22);
+    background-color: var(--color-dark-3);
+  }
+}

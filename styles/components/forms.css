@@ -1,0 +1,66 @@
+@layer components {
+  .field {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.075);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: #fff;
+    font-size: 0.95rem;
+    font-family: var(--font-body);
+    transition: transform var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+    outline: none;
+  }
+  .field::placeholder {
+    color: rgba(255, 255, 255, 0.52);
+  }
+  .field:hover {
+    background: rgba(255, 255, 255, 0.095);
+    border-color: rgba(255, 255, 255, 0.26);
+  }
+  .field:focus {
+    background: rgba(255, 255, 255, 0.11);
+    border-color: rgba(255, 74, 28, 0.7);
+    box-shadow: 0 0 0 4px rgba(255, 74, 28, 0.14);
+  }
+  .field-error {
+    border-color: #ff4444 !important;
+    animation: shake 0.4s;
+  }
+  @keyframes shake {
+    0%,
+    100% {
+      transform: translateX(0);
+    }
+    20%,
+    60% {
+      transform: translateX(-5px);
+    }
+    40%,
+    80% {
+      transform: translateX(5px);
+    }
+  }
+  .field option {
+    background: #1a1a1a;
+    color: #fff;
+  }
+  .form-panel {
+    background: linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.105),
+      rgba(255, 255, 255, 0.055)
+    );
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow:
+      0 24px 70px rgba(0, 0, 0, 0.48),
+      inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  }
+  .form-panel .field {
+    background: rgba(255, 255, 255, 0.085);
+    border-color: rgba(255, 255, 255, 0.2);
+  }
+  .form-panel .field::placeholder {
+    color: rgba(255, 255, 255, 0.56);
+  }
+}
