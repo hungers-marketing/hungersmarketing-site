@@ -42,7 +42,7 @@ export default function CaseStudySidebar({
               key={block.title}
               className="rounded-2xl border border-white/10 bg-white/[0.03] p-5">
               <div className="flex items-start justify-between gap-4 mb-3">
-                <h4 className="font-display text-lg text-white leading-tight">
+                <h4 className="font-display text-lg text-white">
                   {block.title}
                 </h4>
                 <span className="shrink-0 rounded-full bg-brand/10 border border-brand/20 px-3 py-1 text-brand text-xs font-bold">

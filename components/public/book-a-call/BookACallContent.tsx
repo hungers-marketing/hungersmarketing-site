@@ -18,7 +18,7 @@ export default function BookACallContent() {
             </span>
           </div>
 
-          <h1 className="font-display text-4xl leading-[0.98] text-white sm:text-5xl lg:text-6xl">
+          <h1 className="font-display text-4xl text-white sm:text-5xl lg:text-6xl">
             Book a Free <span className="text-brand">Strategy Call</span>
           </h1>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-white/65 sm:text-lg">

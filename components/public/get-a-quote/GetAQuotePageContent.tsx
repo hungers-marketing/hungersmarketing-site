@@ -128,7 +128,7 @@ export default function GetAQuotePageContent() {
           <div className="inline-block px-3 py-1 rounded-full surface-card text-[11px] uppercase tracking-widest mb-5">
             Get a Quote
           </div>
-          <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl leading-[0.95]">
+          <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl">
             Start Your E-commerce{' '}
             <span className="text-brand">Growth Project</span>
           </h1>

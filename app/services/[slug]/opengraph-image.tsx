@@ -13,8 +13,9 @@ export const contentType = 'image/png';
 export default async function Image({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const service = getServiceBySlug(slug);
-  const title = service?.title || 'Shopify Development & Paid Media Service';
-  const subtitle = service?.shortDesc || 'Shopify development and performance marketing for UK, US and UAE ecommerce brands.';
+  const title = service?.h1 || service?.title || 'Shopify, Marketplace, Web & App Services';
+  const subtitle = service?.shortDesc || 'Shopify development, marketplace management, design, marketing, web and app development for UK, US and UAE brands.';
+  const eyebrow = service?.eyebrow || 'Hungers Marketing';
   const logoSrc = getBrandLogoDataUri();
   const fonts = getOgPoppinsFonts();
 
@@ -37,7 +38,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={logoSrc} width={200} height={57} alt="Hungers Marketing" />
           <span style={{ color: '#FF4A1C', fontSize: '18px', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '1.5px' }}>
-            Shopify Partner Service
+            {eyebrow}
           </span>
         </div>
 

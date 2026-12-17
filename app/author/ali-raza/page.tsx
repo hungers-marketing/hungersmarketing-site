@@ -11,7 +11,7 @@ import Breadcrumbs from '@/components/seo/Breadcrumbs';
 
 const author = AUTHORS['ali-raza'];
 const bio = withoutPlaceholders([author.bio])[0]
-  || 'Ali Raza founded Hungers Marketing and leads its Shopify development and ecommerce growth work for UK, US and UAE brands.';
+  || 'Ali Raza founded Hungers Marketing and leads its Shopify development and ecommerce growth work for UK, USA and UAE brands.';
 
 export const metadata: Metadata = createMetadata({
   path: '/author/ali-raza',
@@ -44,7 +44,7 @@ export default function AliRazaAuthorPage() {
           </div>
           <div>
             <Link href="/blog" className="text-xs font-bold uppercase tracking-widest text-brand">Blog Authors</Link>
-            <h1 className="mt-3 font-display text-4xl sm:text-6xl leading-[0.95]">Ali Raza</h1>
+            <h1 className="mt-3 font-display text-4xl sm:text-6xl">Ali Raza</h1>
             <p className="mt-4 max-w-2xl text-white/65 leading-relaxed">
               {bio}
             </p>

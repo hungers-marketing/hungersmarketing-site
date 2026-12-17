@@ -17,7 +17,7 @@ export default function CaseStudiesListContent() {
       <section className="py-12 bg-[#0A0A0A] relative overflow-hidden">
         <div className="container-max text-center relative">
           <div className="inline-block px-3 py-1 rounded-full surface-card text-[11px] uppercase tracking-widest mb-5">Case Studies</div>
-          <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl leading-[0.95] max-w-4xl mx-auto">
+          <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl max-w-4xl mx-auto">
             E-commerce Case Studies & <span className="text-brand">Growth Results</span>
           </h1>
           <p className="mt-7 text-white/65 text-base sm:text-lg max-w-2xl mx-auto">

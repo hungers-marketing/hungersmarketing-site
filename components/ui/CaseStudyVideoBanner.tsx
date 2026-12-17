@@ -31,7 +31,7 @@ export default function CaseStudyVideoBanner({
           <div className="mb-1.5 text-[10px] font-bold uppercase tracking-widest text-white/60">
             {caption}
           </div>
-          <h4 className="font-display text-lg leading-tight text-white">
+          <h4 className="font-display text-lg text-white">
             {heading}
           </h4>
         </div>
@@ -66,7 +66,7 @@ export default function CaseStudyVideoBanner({
           <div className="mb-1.5 text-[10px] font-bold uppercase tracking-widest text-white/60">
             {caption}
           </div>
-          <h4 className="font-display text-lg leading-tight text-white">
+          <h4 className="font-display text-lg text-white">
             {heading}
           </h4>
         </div>

@@ -19,8 +19,8 @@ export default function AboutPageContent() {
           <Breadcrumbs items={[{ name: 'About', path: '/about' }]} className="mb-6" />
           <div className="text-center">
             <div className="inline-block px-3 py-1 rounded-full surface-card text-[11px] uppercase tracking-widest mb-5">About Us</div>
-            <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl leading-[0.95] max-w-4xl mx-auto">About Hungers Marketing, <span className="text-brand">a Shopify agency</span></h1>
-            <p className="mt-7 text-white/65 text-base sm:text-lg max-w-2xl mx-auto">A small, senior team building and growing Shopify stores for UK, US and UAE brands.</p>
+            <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl max-w-4xl mx-auto">About Hungers Marketing, <span className="text-brand">a Shopify agency</span></h1>
+            <p className="mt-7 text-white/65 text-base sm:text-lg max-w-2xl mx-auto">A small, senior team building and growing Shopify stores for UK, USA and UAE brands.</p>
             <div className="flex justify-center"><PageMetaBar updatedAt={ABOUT_UPDATED} /></div>
           </div>
         </div>
@@ -28,7 +28,7 @@ export default function AboutPageContent() {
 
       <section className="py-8">
         <div className="container-max max-w-4xl">
-          <AnswerBlock label="Who we are" summary="Hungers Marketing is a Shopify development and performance marketing agency for ecommerce brands in the UK, US and UAE. We have a UK office in Wolverhampton and a head office in Lahore, Pakistan, and deliver every project remotely: store design and development, migrations, SEO, support retainers and Meta and Google ads." />
+          <AnswerBlock label="Who we are" summary="Hungers Marketing is a Shopify development and performance marketing agency for ecommerce brands in the UK, USA and UAE. We have a UK office in Wolverhampton and a head office in Lahore, Pakistan, and deliver every project remotely: store design and development, migrations, SEO, support retainers and Meta and Google ads." />
         </div>
       </section>
 
@@ -38,7 +38,7 @@ export default function AboutPageContent() {
             <SectionHeader eyebrow="Our Story" title="Built to connect Shopify" highlight="and paid media" align="left" />
             <div className="space-y-4 text-white/70 leading-relaxed">
               <p>Hungers Marketing was founded by Ali Raza, a Shopify developer, on a simple belief: most ecommerce brands are not held back by their product but by a store and marketing that do not work together.</p>
-              <p>We began as a Shopify development studio in Lahore and added design, paid media and SEO as clients asked us to grow the stores we built. Today the core team covers Shopify development, UI/UX and graphic design, performance marketing and engineering, and we work with brands in the UK, US and UAE through a registered UK office in Wolverhampton.</p>
+              <p>We began as a Shopify development studio in Lahore and added design, paid media and SEO as clients asked us to grow the stores we built. Today the core team covers Shopify development, UI/UX and graphic design, performance marketing and engineering, and we work with brands in the UK, USA and UAE through a registered UK office in Wolverhampton.</p>
               <p>Our approach is plain: agree the scope in writing, show work every week, measure results against your own sales data, and hand over everything we build.</p>
             </div>
           </div>

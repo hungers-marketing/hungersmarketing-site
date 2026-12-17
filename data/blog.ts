@@ -234,7 +234,7 @@ Sources: DemandSage digital marketing statistics; BizIQ digital marketing ROI gu
         answer: 'Digital marketing puts your brand in the places buyers already search, scroll, compare, and make decisions. Without that presence, even a strong product can be excluded from the buying journey.',
       },
     ],
-    relatedServices: ['shopify-seo', 'performance-marketing'],
+    relatedServices: ['performance-marketing', 'web-development'],
   },
   {
     slug: 'shopify-agency-pricing-2026',
@@ -339,7 +339,7 @@ Sources: CartCoders 2026 Shopify developer cost study; Hamza Taj 2026 Shopify De
         answer: 'Look for clarity on the post-launch support window, code ownership, app and platform costs, product upload scope, migration cleanup, whether copywriting is included, and whether the price is fixed or open-ended hourly.',
       },
     ],
-    relatedServices: ['shopify-store-development', 'shopify-store-design', 'shopify-support-maintenance'],
+    relatedServices: ['shopify-development', 'graphic-ui-ux-design'],
   },
   {
     slug: 'google-ads-vs-meta-ads-shopify-2026',
@@ -486,7 +486,7 @@ Sources: Ryze AI 2026 Google Ads and Meta Ads Cost Benchmark Reports; Meta Ads L
         answer: 'Directionally yes, but UK CPMs and CPCs run roughly 15% to 25% higher than US averages on Meta once currency is adjusted, and UK search competition varies by category. Use the US and UK figures above as a starting reference, then adjust based on your own account data after 4 to 6 weeks.',
       },
     ],
-    relatedServices: ['performance-marketing', 'shopify-store-development'],
+    relatedServices: ['performance-marketing', 'shopify-development'],
   },
   {
     slug: 'shopify-cro-checklist-2025',
@@ -570,7 +570,7 @@ Every single point of friction you remove is an investment in your store's scala
     readTime: 12,
     tags: ['Shopify', 'CRO', 'E-commerce'],
     keywords: ['shopify cro checklist', 'shopify conversion rate optimisation guide', 'shopify conversion rate optimization checklist'],
-    relatedServices: ['shopify-audit', 'shopify-store-design', 'shopify-store-development'],
+    relatedServices: ['shopify-development', 'graphic-ui-ux-design', 'performance-marketing'],
   },
   {
     slug: 'meta-ads-creative-framework',
@@ -652,7 +652,7 @@ To scale profitably, treat your ad account like an agile laboratory. Continually
     readTime: 10,
     tags: ['Meta Ads', 'Creative', 'Performance'],
     keywords: ['meta ads creative framework', 'ecommerce meta ads creative testing', 'd2c performance marketing'],
-    relatedServices: ['performance-marketing', 'graphic-designing'],
+    relatedServices: ['performance-marketing', 'graphic-ui-ux-design'],
   },
   {
     slug: 'shopify-app-stack-2025',
@@ -730,7 +730,7 @@ Before installing *any* new app, ask yourself: *Does the revenue this app genera
     readTime: 11,
     tags: ['Shopify', 'Apps', 'Performance'],
     keywords: ['minimal shopify app stack', 'best shopify apps 2025', 'shopify speed optimization apps'],
-    relatedServices: ['shopify-support-maintenance', 'shopify-store-development'],
+    relatedServices: ['shopify-development', 'app-development'],
   },
   {
     slug: 'ecommerce-seo-2025',
@@ -786,7 +786,7 @@ SEO in 2025 is no longer about trying to trick an algorithm. It is about buildin
     readTime: 12,
     tags: ['SEO', 'E-commerce', 'AI'],
     keywords: ['ecommerce seo 2025', 'ai search ecommerce seo', 'shopify seo strategy'],
-    relatedServices: ['shopify-seo', 'shopify-migration', 'shopify-store-development'],
+    relatedServices: ['performance-marketing', 'shopify-development', 'ecommerce-marketplace-management'],
   },
   {
     slug: 'brand-identity-d2c',
@@ -830,7 +830,7 @@ In a crowded market, standing out is a strategic necessity. Break free from gene
     readTime: 10,
     tags: ['Branding', 'D2C', 'Design'],
     keywords: ['d2c brand identity', 'ecommerce branding strategy', 'brand identity for d2c brands'],
-    relatedServices: ['shopify-store-design', 'graphic-designing'],
+    relatedServices: ['graphic-ui-ux-design', 'shopify-development'],
   },
   {
     slug: 'tiktok-shop-launch-playbook',
@@ -876,7 +876,7 @@ TikTok Shop is a fast-moving, high-energy sales channel that rewards volume, aut
     readTime: 11,
     tags: ['TikTok', 'E-commerce', 'Growth'],
     keywords: ['tiktok shop launch playbook', 'tiktok shop uk ecommerce', 'tiktok shop growth strategy'],
-    relatedServices: ['performance-marketing'],
+    relatedServices: ['ecommerce-marketplace-management', 'performance-marketing'],
   },
 ];
 

@@ -46,7 +46,7 @@ export default function PortfolioCard({
       <div className="flex flex-1 flex-col justify-between p-5">
         <div>
           <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-2">
-            <h3 className="font-display text-lg font-semibold text-white transition-colors group-hover:text-brand">
+            <h3 className="font-display text-lg text-white transition-colors group-hover:text-brand">
               {item.title}
             </h3>
             <span className="font-accent text-base font-bold text-brand shrink-0">

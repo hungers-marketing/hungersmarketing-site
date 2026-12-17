@@ -38,13 +38,13 @@ export default function HeroSection() {
   const [primaryFrame, secondFrame, thirdFrame] = HERO_FRAMES;
 
   return (
-    <section className="border-b border-white/10 bg-[#0A0A0A] pb-16 pt-28 md:pb-24 md:pt-32">
+    <section className="home-section bg-[#0A0A0A] !pt-28 md:!pt-32">
       <div className="container-max grid items-center gap-12 lg:grid-cols-12 lg:gap-12">
         <div className="lg:col-span-6">
           <p className="mb-4 text-xs font-semibold uppercase tracking-[0.14em] text-brand">
-            Shopify Partner · UK, US &amp; UAE
+            Shopify Partner · UK, USA &amp; UAE
           </p>
-          <h1 className="font-display text-4xl font-bold tracking-tight text-white md:text-5xl lg:text-6xl leading-[1.06]">
+          <h1 className="font-display text-4xl text-white md:text-5xl lg:text-6xl">
             Shopify stores and paid media that grow ecommerce brands
           </h1>
           <p className="mt-5 max-w-[60ch] text-base leading-relaxed text-white/70 sm:text-lg">

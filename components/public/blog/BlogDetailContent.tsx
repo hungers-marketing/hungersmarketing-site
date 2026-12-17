@@ -107,7 +107,7 @@ export default function BlogDetailContent({ slug, post }: Props) {
         <div className="blog-detail relative">
           <Breadcrumbs items={[{ name: 'Blog', path: '/blog' }, { name: p.title, path: `/blog/${p.slug}` }]} className="mb-6" />
           <span className="inline-block px-3 py-1 rounded-full bg-brand/15 text-brand text-[11px] uppercase tracking-widest font-bold mb-5">{p.category}</span>
-          <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl leading-[1.05]">{p.title}</h1>
+          <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl">{p.title}</h1>
           <p className="mt-5 text-white/65 text-base sm:text-lg">{p.excerpt}</p>
           <div className="mt-8 flex items-center gap-4 flex-wrap text-sm">
             <div className="flex items-center gap-2.5">

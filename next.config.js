@@ -1,11 +1,20 @@
 const permanentRedirects = [
   ['/pages/portfolio', '/case-studies'],
-  ['/pages/shopify-virtual-assistant', '/services/shopify-store-development'],
+  ['/pages/shopify-virtual-assistant', '/services/shopify-development'],
   ['/pages/barkadilly', '/case-studies'],
   ['/blogs/blogs/:slug', '/blog/:slug'],
   ['/blogs/:slug', '/blog/:slug'],
   ['/portfolio', '/case-studies'],
   ['/portfolio/:slug*', '/case-studies/:slug*'],
+  ['/services/shopify-store-development', '/services/shopify-development'],
+  ['/services/shopify-store-design', '/services/graphic-ui-ux-design'],
+  ['/services/figma-ui-ux-design', '/services/graphic-ui-ux-design'],
+  ['/services/graphic-designing', '/services/graphic-ui-ux-design'],
+  ['/services/custom-website-development', '/services/web-development'],
+  ['/services/shopify-migration', '/services/shopify-development'],
+  ['/services/shopify-seo', '/services/performance-marketing'],
+  ['/services/shopify-support-maintenance', '/services/shopify-development'],
+  ['/services/shopify-audit', '/services/shopify-development'],
 ];
 
 /** @type {import('next').NextConfig} */

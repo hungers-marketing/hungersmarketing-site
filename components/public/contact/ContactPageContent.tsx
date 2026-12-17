@@ -6,7 +6,7 @@ import { motion } from 'framer-motion';
 import { toast } from 'sonner';
 import { Mail, MapPin, Phone, Send, Check } from 'lucide-react';
 import { Instagram, Linkedin, Facebook } from '@/components/shared/icons/BrandIcons';
-import { SiTiktok } from '@/components/shared/icons/BrandIcons';
+import { SiTiktok, SiYoutube, SiReddit, SiX } from '@/components/shared/icons/BrandIcons';
 import JsonLd from '@/components/seo/JsonLd';
 import { SITE } from '@/constants/site';
 import { PUBLISHED_SERVICES as SERVICES } from '@/data/services';
@@ -90,7 +90,7 @@ export default function ContactPageContent() {
       <section className="py-12 bg-[#0A0A0A] relative overflow-hidden">
         <div className="container-max relative text-center">
           <div className="inline-block px-3 py-1 rounded-full surface-card text-[11px] uppercase tracking-widest mb-5">Contact</div>
-          <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl leading-[0.95]">Let&apos;s Scale Your <span className="text-brand">E-commerce Brand</span></h1>
+          <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl">Let&apos;s Scale Your <span className="text-brand">E-commerce Brand</span></h1>
         </div>
       </section>
 
@@ -134,6 +134,15 @@ export default function ContactPageContent() {
               </a>
               <a href={SITE.social.tiktok} target="_blank" rel="noopener noreferrer" aria-label="TikTok" className="w-10 h-10 rounded-full surface-card flex items-center justify-center text-white/70 hover:text-brand hover:border-brand/40 transition-colors">
                 <SiTiktok size={16} />
+              </a>
+              <a href={SITE.social.youtube} target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="w-10 h-10 rounded-full surface-card flex items-center justify-center text-white/70 hover:text-brand hover:border-brand/40 transition-colors">
+                <SiYoutube size={15} />
+              </a>
+              <a href={SITE.social.x} target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" className="w-10 h-10 rounded-full surface-card flex items-center justify-center text-white/70 hover:text-brand hover:border-brand/40 transition-colors">
+                <SiX size={15} />
+              </a>
+              <a href={SITE.social.reddit} target="_blank" rel="noopener noreferrer" aria-label="Reddit" className="w-10 h-10 rounded-full surface-card flex items-center justify-center text-white/70 hover:text-brand hover:border-brand/40 transition-colors">
+                <SiReddit size={15} />
               </a>
             </div>
           </motion.aside>

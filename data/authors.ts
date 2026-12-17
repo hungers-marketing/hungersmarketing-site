@@ -23,7 +23,7 @@ export const AUTHORS: Record<string, Author> = {
     role: 'Founder & Shopify Developer, Hungers Marketing',
     image: ali?.img || '/brand/hungers-mark.svg',
     url: '/author/ali-raza',
-    bio: placeholderSafe('Ali Raza founded Hungers Marketing and leads its Shopify development and ecommerce growth work for UK, US and UAE brands.'),
+    bio: placeholderSafe('Ali Raza founded Hungers Marketing and leads its Shopify development and ecommerce growth work for UK, USA and UAE brands.'),
     sameAs: [ali?.linkedin || 'https://www.linkedin.com/in/alirazaaofficial/'],
   },
 };

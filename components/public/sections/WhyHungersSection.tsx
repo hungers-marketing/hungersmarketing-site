@@ -5,13 +5,13 @@ import { EXPERIENCE, SITE_STATS, STATS } from '@/constants/stats';
 const DIFFERENTIATORS = [
   'One team for your Shopify store, paid media, email, and conversion tracking.',
   `Shopify Partner team with ${EXPERIENCE} and ${SITE_STATS.brands.display} brands worked with.`,
-  'UK office in Wolverhampton and delivery team in Lahore with daily UK, US and UAE overlap.',
+  'UK office in Wolverhampton and delivery team in Lahore with daily UK, USA and UAE overlap.',
   'Weekly written updates, clean code handoff, and full client ownership of stores and ad accounts.',
 ];
 
 export default function WhyHungersSection() {
   return (
-    <section className="border-t border-white/10 py-16 md:py-24">
+    <section className="home-section">
       <div className="container-max">
         <div className="rounded-2xl border border-white/10 bg-[#121212] p-6 sm:p-10 lg:p-14">
           <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
@@ -19,7 +19,7 @@ export default function WhyHungersSection() {
               <p className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-brand">
                 Why Hungers Marketing
               </p>
-              <h2 className="font-display text-3xl font-bold tracking-tight text-white md:text-4xl lg:text-5xl leading-[1.08]">
+              <h2 className="font-display text-3xl text-white md:text-4xl lg:text-5xl">
                 One team for your store and your ads
               </h2>
               <p className="mt-4 max-w-[60ch] text-base leading-relaxed text-white/70">

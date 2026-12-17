@@ -23,7 +23,7 @@ export default function BlogListContent() {
       <section className="bg-[#0A0A0A] relative">
         <div className="blog-page text-center">
           <div className="inline-block px-3 py-1 rounded-full surface-card text-[11px] uppercase tracking-widest mb-5">Insights</div>
-          <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl leading-[0.95] max-w-4xl mx-auto">The <span className="text-brand">Hungers Journal</span></h1>
+          <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl max-w-4xl mx-auto">The <span className="text-brand">Hungers Journal</span></h1>
           <p className="mt-7 text-white/65 text-base sm:text-lg max-w-2xl mx-auto">Playbooks, frameworks and behind-the-scenes notes from operators in the trenches.</p>
         </div>
       </section>

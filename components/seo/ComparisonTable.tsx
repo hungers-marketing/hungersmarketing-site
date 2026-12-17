@@ -27,7 +27,7 @@ export default function ComparisonTable({
     <div className="my-8 overflow-hidden rounded-2xl border border-white/10 bg-black/40">
       {title && (
         <div className="border-b border-white/10 p-4 sm:px-6">
-          <h3 className="font-display text-lg text-white font-bold">{title}</h3>
+          <h3 className="font-display text-lg text-white">{title}</h3>
         </div>
       )}
       <div className="overflow-x-auto">

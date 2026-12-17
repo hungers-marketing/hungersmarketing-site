@@ -25,7 +25,7 @@ export default function DataDeletionContent() {
             Meta Platform &amp; GDPR Right to Erasure
           </div>
 
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight mb-5">
+          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl mb-5">
             User Data <span className="text-brand">Deletion Instructions</span>
           </h1>
 
@@ -48,7 +48,7 @@ export default function DataDeletionContent() {
 
         {/* Centered Quick Action Card */}
         <div className="mx-auto max-w-2xl p-6 rounded-2xl border border-brand/40 bg-brand/10 mb-12 text-center shadow-xl shadow-brand/5">
-          <h2 className="text-base sm:text-lg font-bold text-white mb-2">Request Immediate Server-Side Data Erasure</h2>
+          <h2 className="text-base sm:text-lg text-white mb-2">Request Immediate Server-Side Data Erasure</h2>
           <p className="text-xs sm:text-sm text-white/80 mb-4 max-w-xl mx-auto leading-relaxed">
             Send an email to our Data Protection Officer with your account or inquiry details. We will acknowledge within 24 hours and purge all records within 48 to 72 hours.
           </p>
@@ -62,7 +62,7 @@ export default function DataDeletionContent() {
 
         {/* Quick-Jump Table of Contents */}
         <nav aria-label="Table of contents" className="mb-14 p-6 rounded-2xl surface-card border border-white/10">
-          <h2 className="text-sm font-semibold uppercase tracking-wider text-white/90 mb-4 text-center">
+          <h2 className="text-sm uppercase tracking-wider text-white/90 mb-4 text-center">
             Table of Contents
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
@@ -81,7 +81,7 @@ export default function DataDeletionContent() {
         {/* Centered Body Content */}
         <div className="prose-blog space-y-10 text-white/80 text-sm sm:text-base leading-relaxed">
           <section id="overview" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">1. Overview &amp; Regulatory Commitment</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">1. Overview &amp; Regulatory Commitment</h2>
             <p>
               In full compliance with the <strong>Facebook Platform Data Policy</strong>, <strong>Meta Platform Terms</strong>,
               and global data privacy frameworks including the <strong>UK General Data Protection Regulation (UK GDPR)</strong>,
@@ -92,7 +92,7 @@ export default function DataDeletionContent() {
           </section>
 
           <section id="data-covered" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">2. Personal &amp; Platform Data Covered</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">2. Personal &amp; Platform Data Covered</h2>
             <p>A data deletion request submitted to Hungers Marketing covers:</p>
             <ul className="list-disc pl-5 space-y-1.5 mt-2">
               <li><strong>Connected Meta Assets:</strong> User Facebook IDs, Instagram Business IDs, Page IDs, and encrypted OAuth access tokens.</li>
@@ -103,7 +103,7 @@ export default function DataDeletionContent() {
           </section>
 
           <section id="method-facebook" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">3. Method 1: Remove App from Facebook / Instagram (Instant)</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">3. Method 1: Remove App from Facebook / Instagram (Instant)</h2>
             <p>
               If you authorized Hungers Marketing through Facebook Login or Meta Graph API and wish to instantly revoke all platform permissions:
             </p>
@@ -121,7 +121,7 @@ export default function DataDeletionContent() {
           </section>
 
           <section id="method-direct" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">4. Method 2: Direct Server-Side Deletion Request</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">4. Method 2: Direct Server-Side Deletion Request</h2>
             <p>
               To request permanent erasure of all personal data, submission history, or customer records across our entire infrastructure:
             </p>
@@ -138,7 +138,7 @@ export default function DataDeletionContent() {
           </section>
 
           <section id="sla-timeline" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">5. SLA Processing Timelines &amp; Confirmation Code</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">5. SLA Processing Timelines &amp; Confirmation Code</h2>
             <p>Hungers Marketing adheres to strict service level agreements for all erasure requests:</p>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-3 text-xs text-center">
               <div className="p-4 rounded-xl surface-card border border-white/10"><span className="text-brand font-bold block text-lg mb-1">&le; 24 Hours</span>Receipt &amp; verification acknowledgment</div>
@@ -151,7 +151,7 @@ export default function DataDeletionContent() {
           </section>
 
           <section id="retention-exceptions" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">6. Retention Exceptions (Statutory Tax &amp; Accounting)</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">6. Retention Exceptions (Statutory Tax &amp; Accounting)</h2>
             <p>
               Once erased, personal data cannot be recovered. However, as permitted under Article 17(3)(b) of the GDPR:
             </p>
@@ -161,7 +161,7 @@ export default function DataDeletionContent() {
           </section>
 
           <section id="contact" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">7. Data Protection Officer Contact</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">7. Data Protection Officer Contact</h2>
             <div className="p-5 rounded-2xl surface-card border border-white/10 text-xs sm:text-sm space-y-1.5">
               <p><strong>Agency:</strong> Hungers Marketing</p>
               <p><strong>Data Officer Email:</strong> <a href={`mailto:${SITE.email}`} className="text-brand underline">{SITE.email}</a></p>

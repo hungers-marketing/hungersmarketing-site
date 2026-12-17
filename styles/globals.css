@@ -10,3 +10,14 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Heading typography. Unlayered and with [class] so it wins over Tailwind text-* line-heights.
+   Weight matches hungersgrowth.com (Poppins 500); slightly open spacing so letters and lines never touch. */
+h1, h2, h3, h4, h5, h6,
+h1[class], h2[class], h3[class], h4[class], h5[class], h6[class] {
+  font-weight: 500;
+}
+h1, h1[class] { line-height: 1.15; letter-spacing: -0.01em; }
+h2, h2[class] { line-height: 1.2; letter-spacing: -0.01em; }
+h3, h3[class] { line-height: 1.3; letter-spacing: 0; }
+h4, h5, h6, h4[class], h5[class], h6[class] { line-height: 1.4; letter-spacing: 0; }

@@ -46,7 +46,7 @@ export default function BlogCard({
               <Clock size={11} /> {post.readTime} min read
             </span>
           </div>
-          <h3 className="font-display text-lg text-white mb-2 leading-tight group-hover:text-brand transition-colors">
+          <h3 className="font-display text-lg text-white mb-2 group-hover:text-brand transition-colors">
             {post.title}
           </h3>
           <p className="text-white/55 text-sm leading-relaxed line-clamp-2">

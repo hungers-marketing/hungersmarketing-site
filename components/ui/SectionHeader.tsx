@@ -33,7 +33,7 @@ export default function SectionHeader({
           </span>
         </div>
       )}
-      <h2 className="font-display text-3xl leading-[1.08] sm:text-4xl lg:text-5xl xl:text-6xl">
+      <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl xl:text-6xl">
         {title}
         {highlight && breakAfterTitle ? <br /> : " "}
         {highlight && <span className="text-brand">{highlight}</span>}

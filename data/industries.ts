@@ -44,7 +44,7 @@ const INDUSTRY_SOURCE: LandingPageMeta[] = [
       { id: 'proof', heading: 'Results', paragraphs: ['{{OWNER_TO_SUPPLY: verified outcomes with timeframes for Clean + Kind and Primally Pure}}'] },
     ],
     caseStudySlugs: ['clean-kind', 'primally-pure'],
-    serviceSlugs: ['shopify-store-development', 'shopify-store-design', 'performance-marketing'],
+    serviceSlugs: ['shopify-development', 'graphic-ui-ux-design', 'performance-marketing'],
     faqs: [],
   },
   {
@@ -73,7 +73,7 @@ const INDUSTRY_SOURCE: LandingPageMeta[] = [
       { id: 'proof', heading: 'Results', paragraphs: ['{{OWNER_TO_SUPPLY: verified outcomes with timeframes for Niswa Fashion and Perfect White Tee}}'] },
     ],
     caseStudySlugs: ['niswa-fashion', 'perfect-white-tee'],
-    serviceSlugs: ['shopify-store-development', 'performance-marketing', 'graphic-designing'],
+    serviceSlugs: ['shopify-development', 'performance-marketing', 'graphic-ui-ux-design'],
     faqs: [],
   },
 ];

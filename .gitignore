@@ -93,3 +93,6 @@ node_modules/@next/swc-linux-arm64-gnu/next-swc.linux-arm64-gnu.node
 
 # Local Claude Code config (launch.json etc.)
 .claude/
+
+# Original full-size source images (WebP copies live in public/)
+design-src/

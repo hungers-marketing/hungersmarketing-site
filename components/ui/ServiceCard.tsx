@@ -18,7 +18,7 @@ export default function ServiceCard({
     >
       <div>
         <ServiceIcon name={service.icon} size={20} strokeWidth={1.75} className="mb-4 text-brand" aria-hidden="true" />
-        <h3 className="font-display text-lg font-semibold leading-snug text-white sm:text-xl">
+        <h3 className="font-display text-lg text-white sm:text-xl">
           {service.title}
         </h3>
         <p className="mt-2.5 text-sm leading-relaxed text-white/70">

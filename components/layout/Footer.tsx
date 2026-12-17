@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Mail, MapPin } from 'lucide-react';
 import { Instagram, Facebook, Linkedin } from '@/components/shared/icons/BrandIcons';
-import { SiTiktok } from '@/components/shared/icons/BrandIcons';
+import { SiTiktok, SiYoutube, SiReddit, SiX } from '@/components/shared/icons/BrandIcons';
 import { SITE, FOOTER_COMPANY, FOOTER_LEGAL } from '@/constants/site';
 import { SITE_STATS } from '@/constants/stats';
 import { SERVICES } from '@/data/services';
@@ -23,12 +23,15 @@ export default function Footer() {
               className="h-12 w-auto object-contain"
             />
           </Link>
-          <p className="text-white/60 text-sm leading-relaxed mb-5">{SITE.tagline}. Shopify Partner agency with {SITE_STATS.brands.display} brands worked with across the UK, US and UAE.</p>
+          <p className="text-white/60 text-sm leading-relaxed mb-5">{SITE.tagline}. Shopify Partner agency with {SITE_STATS.brands.display} brands worked with across the UK, USA and UAE.</p>
           <div className="flex flex-wrap gap-2.5">
             <a href={SITE.social.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white/70 hover:text-brand hover:border-brand/40 transition-colors"><Instagram size={14} /></a>
             <a href={SITE.social.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white/70 hover:text-brand hover:border-brand/40 transition-colors"><Linkedin size={14} /></a>
             <a href={SITE.social.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white/70 hover:text-brand hover:border-brand/40 transition-colors"><Facebook size={14} /></a>
             <a href={SITE.social.tiktok} target="_blank" rel="noopener noreferrer" aria-label="TikTok" className="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white/70 hover:text-brand hover:border-brand/40 transition-colors"><SiTiktok size={14} /></a>
+            <a href={SITE.social.youtube} target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white/70 hover:text-brand hover:border-brand/40 transition-colors"><SiYoutube size={14} /></a>
+            <a href={SITE.social.x} target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" className="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white/70 hover:text-brand hover:border-brand/40 transition-colors"><SiX size={14} /></a>
+            <a href={SITE.social.reddit} target="_blank" rel="noopener noreferrer" aria-label="Reddit" className="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white/70 hover:text-brand hover:border-brand/40 transition-colors"><SiReddit size={14} /></a>
           </div>
         </div>
 

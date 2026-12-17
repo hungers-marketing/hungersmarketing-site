@@ -31,7 +31,7 @@ export default function TermsContent() {
             International Commercial Service Terms
           </div>
 
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight mb-5">
+          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl mb-5">
             Terms of <span className="text-brand">Service</span>
           </h1>
 
@@ -54,7 +54,7 @@ export default function TermsContent() {
 
         {/* Quick-Jump Table of Contents */}
         <nav aria-label="Table of contents" className="mb-14 p-6 rounded-2xl surface-card border border-white/10">
-          <h2 className="text-sm font-semibold uppercase tracking-wider text-white/90 mb-4 text-center">
+          <h2 className="text-sm uppercase tracking-wider text-white/90 mb-4 text-center">
             Table of Contents
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
@@ -73,7 +73,7 @@ export default function TermsContent() {
         {/* Centered Body Content */}
         <div className="prose-blog space-y-10 text-white/80 text-sm sm:text-base leading-relaxed">
           <section id="agreement" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">1. Agreement &amp; Agency Scope</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">1. Agreement &amp; Agency Scope</h2>
             <p>
               These Terms of Service (&quot;Terms&quot;, &quot;Agreement&quot;) constitute a legally binding agreement between
               <strong> Hungers Marketing</strong> (&quot;Agency&quot;, &quot;we&quot;, &quot;our&quot;, or &quot;us&quot;) and the client
@@ -86,7 +86,7 @@ export default function TermsContent() {
           </section>
 
           <section id="sow-services" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">2. Statements of Work &amp; Deliverables</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">2. Statements of Work &amp; Deliverables</h2>
             <p>
               Our engagements are structured through specific project proposals or ongoing monthly retainers encompassing:
             </p>
@@ -101,7 +101,7 @@ export default function TermsContent() {
           </section>
 
           <section id="client-responsibilities" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">3. Client Obligations &amp; Platform Access</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">3. Client Obligations &amp; Platform Access</h2>
             <p>To enable timely milestone completion, the Client agrees to:</p>
             <ul className="list-disc pl-5 space-y-1.5 mt-2">
               <li>Supply necessary brand assets, product imagery, copy, and vector logos in high-resolution formats.</li>
@@ -112,7 +112,7 @@ export default function TermsContent() {
           </section>
 
           <section id="fees-billing" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">4. Fees, Retainers &amp; Payment Terms</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">4. Fees, Retainers &amp; Payment Terms</h2>
             <ul className="list-disc pl-5 space-y-1.5 mt-2">
               <li><strong>Fixed-Price Projects:</strong> Require an upfront commitment deposit (typically 50%) prior to project kickoff, with milestone balances due upon delivery and sign-off.</li>
               <li><strong>Monthly Growth Retainers:</strong> Invoiced monthly in advance on or before the monthly renewal date.</li>
@@ -122,7 +122,7 @@ export default function TermsContent() {
           </section>
 
           <section id="ad-spend" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">5. Advertising Spend &amp; Direct Platform Billing</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">5. Advertising Spend &amp; Direct Platform Billing</h2>
             <div className="p-4 rounded-xl border border-brand/30 bg-brand/10 text-xs text-white/80 mb-2">
               <strong>Direct Billing Standard:</strong> All advertising spend (media budget) is paid directly by the Client to advertising networks (Meta, Google, TikTok, LinkedIn) through the Client&apos;s own billing profiles. Agency service fees strictly cover strategic, creative, and technical management.
             </div>
@@ -130,7 +130,7 @@ export default function TermsContent() {
           </section>
 
           <section id="intellectual-property" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">6. Intellectual Property &amp; Deliverable Ownership</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">6. Intellectual Property &amp; Deliverable Ownership</h2>
             <p>
               <strong>100% Client Ownership Upon Final Payment:</strong> Upon full settlement of all outstanding invoices relating to an engagement, the Client owns all custom code, UI designs, bespoke ad creatives, copy, and landing pages developed specifically for the Client&apos;s brand.
             </p>
@@ -140,7 +140,7 @@ export default function TermsContent() {
           </section>
 
           <section id="performance-disclaimers" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">7. Marketing Results &amp; Performance Disclaimers</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">7. Marketing Results &amp; Performance Disclaimers</h2>
             <p>
               Hungers Marketing executes all marketing services with premier professional care, utilizing modern data-driven methodologies and creative testing. However, e-commerce commercial results are subject to market forces beyond agency control:
             </p>
@@ -155,7 +155,7 @@ export default function TermsContent() {
           </section>
 
           <section id="confidentiality" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">8. Confidentiality &amp; Portfolio Usage</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">8. Confidentiality &amp; Portfolio Usage</h2>
             <p>
               Both parties agree to treat all proprietary business data, customer records, and commercial strategies disclosed during
               the partnership as strictly confidential.
@@ -167,7 +167,7 @@ export default function TermsContent() {
           </section>
 
           <section id="warranties-liability" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">9. Warranties &amp; Limitation of Liability</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">9. Warranties &amp; Limitation of Liability</h2>
             <p>
               <strong>30-Day Development Warranty:</strong> Custom Shopify themes and web code developed by Hungers Marketing include a 30-day bug-fixing warranty from delivery, covering defects directly attributable to our custom code.
             </p>
@@ -180,7 +180,7 @@ export default function TermsContent() {
           </section>
 
           <section id="cancellation-termination" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">10. Term, Notice &amp; Termination (30 Days)</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">10. Term, Notice &amp; Termination (30 Days)</h2>
             <ul className="list-disc pl-5 space-y-1.5 mt-2">
               <li><strong>Monthly Retainers:</strong> Either party may terminate an active retainer engagement by providing <strong>thirty (30) calendar days written notice</strong> via email following the completion of any initial minimum commitment term specified in the SOW.</li>
               <li><strong>Project Contracts:</strong> Fixed-price project deposits are non-refundable once work has commenced. In the event of early Client cancellation, Client remains liable for all work executed up to the termination date.</li>
@@ -189,14 +189,14 @@ export default function TermsContent() {
           </section>
 
           <section id="third-parties" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">11. Third-Party Platforms (Shopify, Meta, Google)</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">11. Third-Party Platforms (Shopify, Meta, Google)</h2>
             <p>
               Client acknowledges that the Agency utilizes third-party platforms (Shopify, Meta, Google, TikTok, Klaviyo). The Agency is not liable for platform downtime, policy enforcement actions, ad account rejections, or merchant account holds enforced by external networks.
             </p>
           </section>
 
           <section id="governing-law" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">12. Governing Law &amp; Dispute Resolution</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">12. Governing Law &amp; Dispute Resolution</h2>
             <p>
               These Terms, their interpretation, and any commercial disputes arising out of them shall be governed by and construed in accordance with the <strong>laws of England and Wales</strong>.
             </p>
@@ -206,7 +206,7 @@ export default function TermsContent() {
           </section>
 
           <section id="contact" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">13. Legal Inquiries &amp; Notices</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">13. Legal Inquiries &amp; Notices</h2>
             <p>Formal notices, contractual correspondence, and legal inquiries should be directed to:</p>
             <div className="p-5 rounded-2xl surface-card border border-white/10 text-xs sm:text-sm space-y-1.5 mt-3">
               <p><strong>Legal Entity:</strong> Hungers Marketing</p>

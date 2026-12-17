@@ -34,7 +34,7 @@ ${BLOG_POSTS.map((b) => `- [${b.title}](${SITE_URL}/blog/${b.slug}): ${b.excerpt
 
 ## Company
 - About and key facts: ${SITE_URL}/about
-- Free Shopify store audit: ${SITE_URL}/services/shopify-audit
+- All services: ${SITE_URL}/services
 - Book a call: ${SITE_URL}/book-a-call
 `;
 

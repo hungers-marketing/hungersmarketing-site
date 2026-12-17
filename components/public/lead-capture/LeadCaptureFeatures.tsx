@@ -19,7 +19,7 @@ export function LeadCaptureFeatures() {
       </div>
       <h2
         id="lead-capture-title"
-        className="pr-8 font-display text-[26px] leading-[1.04] tracking-normal text-white sm:text-[30px] md:pr-0 md:text-[34px]"
+        className="pr-8 font-display text-[26px] text-white sm:text-[30px] md:pr-0 md:text-[34px]"
       >
         Get a <span className="text-brand">Free</span> Brand Audit for Your Business
       </h2>

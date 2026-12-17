@@ -13,9 +13,9 @@ export default function ReviewsPage() {
       <section className="py-12 bg-[#0A0A0A]">
         <div className="container-max">
           <Breadcrumbs items={[{ name: 'Reviews', path: '/reviews' }]} className="mb-6" />
-          <h1 className="font-display text-4xl sm:text-6xl leading-[0.95]">Hungers Marketing client reviews</h1>
+          <h1 className="font-display text-4xl sm:text-6xl">Hungers Marketing client reviews</h1>
           <p className="mt-5 text-white/70 max-w-2xl">
-            Feedback from founders, marketing leads and ecommerce operators across the UK, US and UAE.
+            Feedback from founders, marketing leads and ecommerce operators across the UK, USA and UAE.
           </p>
         </div>
       </section>

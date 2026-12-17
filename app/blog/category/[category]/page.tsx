@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
     title: `${label} Articles for Ecommerce`,
     // Thin listing pages: kept crawlable for links but out of the index and sitemap.
     noindex: true,
-    description: `Every ${label} article on the Hungers Marketing blog: practical guides for Shopify and ecommerce teams in the UK, US and UAE, reviewed by our team.`,
+    description: `Every ${label} article on the Hungers Marketing blog: practical guides for Shopify and ecommerce teams in the UK, USA and UAE, reviewed by our team.`,
   });
 }
 
@@ -44,7 +44,7 @@ export default async function BlogCategoryPage({ params }: { params: Promise<{ c
       <section className="bg-[#0A0A0A] relative overflow-hidden">
         <div className="blog-page relative text-center">
           <div className="inline-block px-3 py-1 rounded-full surface-card text-[11px] uppercase tracking-widest mb-5">Blog Category</div>
-          <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl leading-[0.95] max-w-4xl mx-auto">{label} Articles</h1>
+          <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl max-w-4xl mx-auto">{label} Articles</h1>
           <p className="mt-7 text-white/65 text-base sm:text-lg max-w-2xl mx-auto">
             Practical {label.toLowerCase()} guides for ecommerce and Shopify teams growing in the UK and global markets.
           </p>

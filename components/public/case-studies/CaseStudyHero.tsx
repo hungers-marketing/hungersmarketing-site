@@ -41,7 +41,7 @@ export default function CaseStudyHero({
               <span className="w-2 h-2 rounded-full bg-brand animate-pulse" />
               {item.category}
             </div>
-            <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl leading-[0.95] text-white">
+            <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl text-white">
               {heroTitle}
             </h1>
             <p className="mt-6 text-white/70 text-base sm:text-lg max-w-xl leading-relaxed">

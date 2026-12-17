@@ -3,7 +3,7 @@ import { PROCESS } from '@/constants/stats';
 
 export default function ProcessSection() {
   return (
-    <section className="border-t border-white/10 py-16 md:py-24">
+    <section className="home-section">
       <div className="container-max">
         <SectionHeader
           eyebrow="Process"
@@ -21,7 +21,7 @@ export default function ProcessSection() {
               <div className="font-accent text-xs font-bold uppercase tracking-wider text-brand">
                 Step {step.step}
               </div>
-              <h3 className="mt-2 font-display text-lg font-semibold text-white">
+              <h3 className="mt-2 font-display text-lg text-white">
                 {step.title}
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-white/70">

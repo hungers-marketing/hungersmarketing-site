@@ -20,11 +20,12 @@ export default function CaseStudyDetailPage({ slug }: CaseStudyDetailPageProps) 
 
   const serviceSlugs =
     item.slug === "perfect-white-tee"
-      ? ["performance-marketing", "shopify-store-development"]
-      : item.slug === "pakistan-skills-bridge-institute" ||
-          item.slug === "techsolutions"
-        ? ["custom-website-development", "figma-ui-ux-design"]
-        : ["shopify-store-development", "shopify-store-design"];
+      ? ["performance-marketing", "shopify-development"]
+      : item.slug === "pakistan-skills-bridge-institute"
+        ? ["app-development", "web-development"]
+        : item.slug === "techsolutions"
+          ? ["web-development", "graphic-ui-ux-design"]
+          : ["shopify-development", "graphic-ui-ux-design"];
 
   const servicesUsed = serviceSlugs
     .map((serviceSlug) => getServiceBySlug(serviceSlug))

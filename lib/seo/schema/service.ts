@@ -1,4 +1,4 @@
-import type { Service, WithContext } from 'schema-dts';
+import type { ItemList, Service, WithContext } from 'schema-dts';
 import { SITE_NAME, SITE_URL } from '@/constants/seo';
 import type { LandingPageMeta, ServiceMeta } from '@/types';
 
@@ -42,5 +42,23 @@ export function buildMarketServiceSchema(page: LandingPageMeta): WithContext<Ser
     url,
     provider,
     areaServed: countries(page.areaServed?.length ? page.areaServed : ['GB', 'US', 'AE']),
+  };
+}
+
+/** ItemList structured data for the /services overview page. */
+export function buildServiceItemListSchema(services: ServiceMeta[]): WithContext<ItemList> {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Hungers Marketing Services',
+    url: `${SITE_URL}/services`,
+    numberOfItems: services.length,
+    itemListElement: services.map((service, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: service.shortTitle,
+      description: service.shortDesc,
+      url: `${SITE_URL}/services/${service.slug}`,
+    })),
   };
 }

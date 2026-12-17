@@ -15,7 +15,7 @@ export async function GET() {
 - **Legal Name**: Hungers Marketing Ltd
 - **Brand**: Hungers Marketing
 - **Core Industry**: Digital Marketing & Ecommerce Technology Agency
-- **Specialisms**: Shopify 2.0 Custom Theme Development, Performance Meta Ads (CAPI, Consolidated Structures), Google Ads (Performance Max, Shopping), UI/UX Figma Design, Klaviyo Lifecycle Email Automation, Conversion Rate Optimization (CRO).
+- **Specialisms**: Shopify 2.0 & Shopify Plus Development, Amazon/eBay/TikTok Shop/Temu Marketplace Management, Graphic & UI/UX Design in Figma, Performance Marketing & SEO (Meta, Google, TikTok, Klaviyo), Custom Web Development (Next.js, Headless Shopify, WordPress), and Mobile & Web App Development (React Native, SaaS, Custom Shopify Apps).
 - **Official Website**: ${SITE_URL}
 - **UK office**: ${SITE.locationUK}
 - **Head office**: ${SITE.locationPK}

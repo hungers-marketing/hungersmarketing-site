@@ -10,13 +10,13 @@ export default function TestimonialsSection() {
   const visible = showAll ? TESTIMONIALS : TESTIMONIALS.slice(0, 6);
 
   return (
-    <section className="border-t border-white/10 py-16 md:py-24">
+    <section className="home-section">
       <div className="container-max">
         <SectionHeader
           eyebrow="Client reviews"
           title="What ecommerce teams"
           highlight="say"
-          subtitle="Feedback from founders and marketing leads across the UK, US and UAE."
+          subtitle="Feedback from founders and marketing leads across the UK, USA and UAE."
         />
 
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">

@@ -53,7 +53,7 @@ const PlatformChip = ({ platform }: { platform: Platform }) => {
 const PlatformSlider = () => {
   return (
     <section
-      className="relative w-full overflow-hidden py-12 border-b border-white/5 px-4 md:px-8 lg:px-10"
+      className="home-section relative w-full overflow-hidden px-4 md:px-8 lg:px-10"
       style={{ background: "var(--color-dark)" }}
       aria-label="Technology platforms we work with"
     >

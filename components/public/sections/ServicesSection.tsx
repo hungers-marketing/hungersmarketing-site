@@ -4,13 +4,13 @@ import { SERVICES } from '@/data/services';
 
 export default function ServicesSection() {
   return (
-    <section id="services" className="py-16 md:py-24">
+    <section id="services" className="home-section">
       <div className="container-max">
         <SectionHeader
           eyebrow="Services"
           title="What we build and"
           highlight="manage"
-          subtitle="Shopify development, design, paid acquisition, and conversion work delivered by one team."
+          subtitle="Shopify development, marketplace management, design, performance marketing, web and app development delivered by one team."
         />
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {SERVICES.slice(0, 6).map((service, index) => (

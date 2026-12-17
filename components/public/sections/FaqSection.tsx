@@ -20,7 +20,7 @@ export default function FaqSection({
   const baseId = useId();
 
   return (
-    <section className="border-t border-white/10 py-16 md:py-24">
+    <section className="home-section">
       <div className="container-max max-w-4xl">
         <SectionHeader
           eyebrow="FAQ"

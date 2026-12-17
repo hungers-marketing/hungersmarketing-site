@@ -4,24 +4,79 @@ export * from './pages.types';
 
 export interface NavLink { label: string; href: string; }
 
+export interface ServiceProblemItem {
+  title: string;
+  description: string;
+}
+
+export interface ServiceIncludedItem {
+  title: string;
+  outcome: string;
+  detail: string;
+  blogSlug?: string;
+}
+
+export interface ServiceAiItem {
+  title: string;
+  description: string;
+}
+
+export interface ServiceAiSection {
+  heading: string;
+  intro: string;
+  items: ServiceAiItem[];
+  proofNote?: string;
+}
+
+export interface ServiceProcessStep {
+  step: string;
+  timeframe: string;
+  title: string;
+  description: string;
+}
+
+export interface ServiceFitData {
+  greatFit: string[];
+  notRightFit: string[];
+}
+
+export interface ServiceHeroProofLine {
+  text: string;
+  linkLabel: string;
+  href: string;
+}
+
 export interface ServiceMeta {
   slug: string;
   title: string;
   shortTitle: string;
+  eyebrow: string;
   tagline: string;
+  heroPromise: string;
   icon: string;
   shortDesc: string;
   intro: string;
+  overviewParagraphs: string[];
+  showShopifyPartnerBadge?: boolean;
+  showAdSpendStats?: boolean;
+  heroProofLine?: ServiceHeroProofLine;
+  overviewBullets: [string, string, string];
+  aiOneLiner: string;
+  problems: ServiceProblemItem[];
+  includedItems: ServiceIncludedItem[];
+  aiSection: ServiceAiSection;
+  processSteps: ServiceProcessStep[];
+  fit: ServiceFitData;
   benefits: { icon: string; title: string; desc: string }[];
   approach: { step: string; title: string; desc: string }[];
   includes: string[];
   tools: string[];
   packages: PricingPackage[];
+  showPricing?: boolean;
   pricingHeading?: string;
   pricingNote?: string;
   faqs: FaqItem[];
   testimonials: TestimonialItem[];
-  /** SEO overhaul fields (all optional so legacy entries keep compiling). */
   published?: boolean;
   wave?: 1 | 2 | 3;
   metaTitle?: string;
@@ -33,6 +88,8 @@ export interface ServiceMeta {
   parent?: string;
   sections?: ContentSection[];
   caseStudySlugs?: string[];
+  /** Optional heading for the proof section (e.g. when the work shown is related, not service-specific). */
+  proofTitle?: string;
   relatedServiceSlugs?: string[];
   relatedPostSlugs?: string[];
   marketPaths?: string[];

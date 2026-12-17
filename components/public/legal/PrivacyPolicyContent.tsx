@@ -31,7 +31,7 @@ export default function PrivacyPolicyContent() {
             Global Privacy &amp; Data Protection Standard
           </div>
 
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight mb-5">
+          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl mb-5">
             Privacy <span className="text-brand">Policy</span>
           </h1>
 
@@ -54,7 +54,7 @@ export default function PrivacyPolicyContent() {
 
         {/* Quick-Jump Table of Contents */}
         <nav aria-label="Table of contents" className="mb-14 p-6 rounded-2xl surface-card border border-white/10">
-          <h2 className="text-sm font-semibold uppercase tracking-wider text-white/90 mb-4 text-center">
+          <h2 className="text-sm uppercase tracking-wider text-white/90 mb-4 text-center">
             Table of Contents
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
@@ -73,7 +73,7 @@ export default function PrivacyPolicyContent() {
         {/* Centered Body Content */}
         <div className="prose-blog space-y-10 text-white/80 text-sm sm:text-base leading-relaxed">
           <section id="controller" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">1. Data Controller &amp; Scope</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">1. Data Controller &amp; Scope</h2>
             <p>
               Hungers Marketing (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;) operates as a premier e-commerce growth agency
               specializing in custom Shopify development, performance marketing (Meta, Google, TikTok, and LinkedIn Ads), and conversion
@@ -91,7 +91,7 @@ export default function PrivacyPolicyContent() {
           </section>
 
           <section id="legal-bases" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">2. Legal Bases for Processing (GDPR Art. 6)</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">2. Legal Bases for Processing (GDPR Art. 6)</h2>
             <p>We only collect and process personal data when permitted under applicable international data protection frameworks:</p>
             <ul className="list-disc pl-5 space-y-1.5 mt-2">
               <li><strong>Contractual Performance:</strong> Providing services, managing Shopify stores, running paid campaigns, and processing project deliverables.</li>
@@ -102,7 +102,7 @@ export default function PrivacyPolicyContent() {
           </section>
 
           <section id="data-collected" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">3. Personal Data We Collect</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">3. Personal Data We Collect</h2>
             <p>Depending on your interaction with Hungers Marketing, we collect the following categories of data:</p>
             <ul className="list-disc pl-5 space-y-1.5 mt-2">
               <li><strong>Contact &amp; Identification Data:</strong> Full name, professional email address, phone number, company name, billing details, and physical business address.</li>
@@ -113,7 +113,7 @@ export default function PrivacyPolicyContent() {
           </section>
 
           <section id="social-meta-google" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">4. Meta, Google &amp; Social Platform Integrations</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">4. Meta, Google &amp; Social Platform Integrations</h2>
             <p>
               When clients grant our team authorized access to manage their Meta (Facebook / Instagram) or LinkedIn pages,
               ad accounts, or performance reporting with their permission:
@@ -127,7 +127,7 @@ export default function PrivacyPolicyContent() {
           </section>
 
           <section id="data-usage" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">5. How We Use Personal Data</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">5. How We Use Personal Data</h2>
             <p>Collected data is deployed strictly for business purposes:</p>
             <ul className="list-disc pl-5 space-y-1.5 mt-2">
               <li>Delivering bespoke performance marketing, Shopify theme development, and creative strategy.</li>
@@ -138,7 +138,7 @@ export default function PrivacyPolicyContent() {
           </section>
 
           <section id="cookies-tracking" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">6. Cookies, Pixels &amp; Tracking Technologies</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">6. Cookies, Pixels &amp; Tracking Technologies</h2>
             <p>
               Our website uses cookies and similar technologies to enhance user navigation and measure conversion attribution:
             </p>
@@ -154,7 +154,7 @@ export default function PrivacyPolicyContent() {
           </section>
 
           <section id="subprocessors" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">7. Sub-Processors &amp; Data Sharing (No Sale of Data)</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">7. Sub-Processors &amp; Data Sharing (No Sale of Data)</h2>
             <div className="p-4 rounded-xl border border-emerald-500/30 bg-emerald-500/10 text-emerald-200 text-xs mb-3">
               <strong>Zero Data Monetization Guarantee:</strong> Hungers Marketing has never sold, rented, or bartered user or client personal data to data brokers, advertising aggregators, or third parties for commercial gain, and will never do so.
             </div>
@@ -168,7 +168,7 @@ export default function PrivacyPolicyContent() {
           </section>
 
           <section id="international-transfers" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">8. International Data Transfers (UK / EEA / Global)</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">8. International Data Transfers (UK / EEA / Global)</h2>
             <p>
               As a global agency with offices in the United Kingdom and Pakistan, cross-border data transfers are safeguarded through:
             </p>
@@ -180,7 +180,7 @@ export default function PrivacyPolicyContent() {
           </section>
 
           <section id="security" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">9. Security Measures &amp; Encryption at Rest</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">9. Security Measures &amp; Encryption at Rest</h2>
             <p>
               We enforce multi-tiered defense protocols: perimeter firewalls, automated rate limiting, HTTP security headers
               (Strict-Transport-Security, X-Frame-Options, Content Security Policy), continuous database backups, and encrypted token stores.
@@ -188,7 +188,7 @@ export default function PrivacyPolicyContent() {
           </section>
 
           <section id="retention" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">10. Data Retention &amp; Archival</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">10. Data Retention &amp; Archival</h2>
             <p>
               Personal data is retained only as long as necessary to fulfill the purposes outlined in this policy or satisfy legal requirements:
             </p>
@@ -200,7 +200,7 @@ export default function PrivacyPolicyContent() {
           </section>
 
           <section id="rights" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">11. Your Legal Rights (UK GDPR, EU GDPR, CCPA)</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">11. Your Legal Rights (UK GDPR, EU GDPR, CCPA)</h2>
             <p>Under international privacy laws, you possess enforceable rights:</p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-3 text-xs">
               <div className="p-3 rounded-xl surface-card border border-white/10"><strong className="text-white block mb-0.5">Right of Access (SAR)</strong>Request a full copy of personal data we maintain concerning you.</div>
@@ -214,14 +214,14 @@ export default function PrivacyPolicyContent() {
           </section>
 
           <section id="children" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">12. Protection of Minors</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">12. Protection of Minors</h2>
             <p>
               Hungers Marketing provides services exclusively to commercial enterprises and adults aged 18 and older. We do not knowingly solicit or collect data from children under 16. If you believe a minor has submitted personal information, please notify us immediately for prompt erasure.
             </p>
           </section>
 
           <section id="contact" className="scroll-mt-24">
-            <h2 className="text-xl sm:text-2xl font-bold text-white mb-3">13. Data Protection Inquiries &amp; Contacts</h2>
+            <h2 className="text-xl sm:text-2xl text-white mb-3">13. Data Protection Inquiries &amp; Contacts</h2>
             <p>To exercise your statutory privacy rights, submit inquiries, or communicate with our Data Protection Officer:</p>
             <div className="p-5 rounded-2xl surface-card border border-white/10 text-xs sm:text-sm space-y-1.5 mt-3">
               <p><strong>Entity Name:</strong> Hungers Marketing</p>

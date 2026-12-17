@@ -21,7 +21,7 @@ export default function CaseStudyCta({
         <div className="inline-block px-3 py-1 rounded-full surface-card text-[10px] uppercase tracking-widest mb-5 font-semibold text-white/70">
           {ctaLabel}
         </div>
-        <h2 className="font-display text-3xl sm:text-5xl lg:text-6xl text-white max-w-2xl mx-auto leading-[0.95] mb-6">
+        <h2 className="font-display text-3xl sm:text-5xl lg:text-6xl text-white max-w-2xl mx-auto mb-6">
           {ctaHeading}
         </h2>
         <p className="text-white/60 text-sm sm:text-base max-w-xl mx-auto mb-8">

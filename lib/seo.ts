@@ -99,13 +99,13 @@ export const PAGE_SEO = {
     absoluteTitle: true,
     title: 'Shopify Agency UK for DTC Brands | Hungers Marketing',
     description:
-      'Shopify agency UK brands hire for store development, design, migration, SEO and paid media. Serving UK, US and UAE brands. Book a free store audit.',
+      'Shopify agency UK brands hire for store development, design, migration, SEO and paid media. Serving UK, USA and UAE brands. Book a free store audit.',
   }),
   services: createMetadata({
     path: '/services',
-    title: 'Shopify and Ecommerce Services',
+    title: 'Shopify, Marketplace, Design, Marketing, Web & App Services',
     description:
-      'Every Hungers Marketing service: Shopify development, design, migration, SEO, audits, support and paid media for UK, US and UAE ecommerce brands.',
+      'Six core services from Hungers Marketing: Shopify development, marketplace management, graphic and UI/UX design, performance marketing and SEO, web and app development.',
   }),
   portfolio: createMetadata({
     path: '/case-studies',
@@ -166,7 +166,7 @@ export const PAGE_SEO = {
     path: '/reviews',
     title: 'Client Reviews',
     description:
-      'Client reviews of Hungers Marketing Shopify development and performance marketing work from ecommerce brands across the UK, US and UAE.',
+      'Client reviews of Hungers Marketing Shopify development and performance marketing work from ecommerce brands across the UK, USA and UAE.',
   }),
 } satisfies Record<string, Metadata>;
 
@@ -176,6 +176,7 @@ export const SERVICE_SEO: Record<string, Metadata> = Object.fromEntries(
     createMetadata({
       path: `/services/${service.slug}`,
       title: service.metaTitle || service.title,
+      absoluteTitle: Boolean(service.metaTitle),
       description: service.metaDescription || service.shortDesc,
       noindex: !isServicePublished(service),
     }),

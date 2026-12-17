@@ -36,7 +36,7 @@ export default function CaseStudyNarrative({ bespoke }: CaseStudyNarrativeProps)
         </p>
 
         <div className="space-y-3.5">
-          <h4 className="text-white text-xs font-bold uppercase tracking-wider text-white/80">
+          <h4 className="text-white text-xs uppercase tracking-wider text-white/80">
             Key Accomplishments
           </h4>
           {milestones.map((m: string, idx: number) => (

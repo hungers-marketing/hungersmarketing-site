@@ -37,12 +37,12 @@ export default function LandingPageContent({ page }: { page: LandingPageMeta }) 
         <div className="container-max relative">
           <Breadcrumbs items={crumbs} className="mb-6" />
           <div className="inline-block px-3 py-1 rounded-full surface-card text-[11px] uppercase tracking-widest mb-5">{page.eyebrow}</div>
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[0.98] max-w-4xl">{page.h1}</h1>
+          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl max-w-4xl">{page.h1}</h1>
           <p className="mt-5 text-brand text-lg font-display max-w-3xl">{page.tagline}</p>
           <PageMetaBar updatedAt={page.updatedAt} />
           <div className="mt-8 flex flex-wrap gap-4">
-            <Link href="/services/shopify-audit" className="btn btn-primary">Get a free store audit <ArrowRight size={16} aria-hidden="true" /></Link>
-            <Link href="/book-a-call" className="btn btn-ghost">Book a strategy call</Link>
+            <Link href="/book-a-call" className="btn btn-primary">Book a free review <ArrowRight size={16} aria-hidden="true" /></Link>
+            <Link href="/services/shopify-development" className="btn btn-ghost">Explore Shopify development</Link>
           </div>
         </div>
       </section>

@@ -14,7 +14,7 @@ import { SITE_URL } from '@/constants/seo';
  */
 const STATIC_ROUTES: { path: string; lastModified: string; priority: number }[] = [
   { path: '', lastModified: '2026-11-05', priority: 1.0 },
-  { path: '/services', lastModified: '2026-11-05', priority: 0.9 },
+  { path: '/services', lastModified: '2026-12-17', priority: 0.9 },
   { path: '/case-studies', lastModified: '2026-09-25', priority: 0.8 },
   { path: '/reviews', lastModified: '2026-12-16', priority: 0.7 },
   { path: '/blog', lastModified: '2026-11-05', priority: 0.8 },
