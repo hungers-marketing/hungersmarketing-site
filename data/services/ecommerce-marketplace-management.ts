@@ -68,7 +68,7 @@ export const ecommerceMarketplaceManagementService: ServiceMeta = {
       title: 'Product listings and catalogue optimisation',
       outcome: 'Turn browsers into buyers with channel-specific titles, bullet points, backend search terms, A+ enhanced content and clear product imagery.',
       detail: 'Every SKU is mapped with clean variations, accurate category item specifics and conversion-led comparison charts tailored to each marketplace.',
-      blogSlug: 'ecommerce-seo-2025',
+      blogSlug: 'ecommerce-seo-guide',
     },
     {
       title: 'Inventory and order sync with Shopify',
@@ -239,8 +239,8 @@ export const ecommerceMarketplaceManagementService: ServiceMeta = {
   ],
   relatedPostSlugs: [
     'tiktok-shop-launch-playbook',
-    'ecommerce-seo-2025',
-    'shopify-app-stack-2025',
+    'ecommerce-seo-guide',
+    'shopify-app-stack',
   ],
   marketPaths: ['/shopify-agency-uk', '/shopify-agency-usa', '/shopify-agency-uae'],
 };

@@ -1,6 +1,8 @@
 import type { BespokeCaseStudyDetails } from "@/types";
+import { HUNGERSGROWTH_CASE_STUDY } from "@/data/case-study-details/hungersgrowth";
 
 export const CASE_STUDY_DETAILS: Record<string, BespokeCaseStudyDetails> = {
+  hungersgrowth: HUNGERSGROWTH_CASE_STUDY,
   "perfect-white-tee": {
     challenge:
       "Perfect White Tee was a premium California essentials brand: strong product, zero digital infrastructure. They had no Shopify store, no brand system, no paid media, and no email list. Their entire revenue depended on wholesale with no direct-to-consumer channel. Without a full-stack build from the ground up, they had no path to capturing the US DTC market.",
@@ -443,6 +445,18 @@ export const CASE_STUDY_DETAILS: Record<string, BespokeCaseStudyDetails> = {
     ],
   },
   "casa-ora-miami": {
+    caseImages: [
+      {
+        src: "/images/portfolio/casa-ora-miami-custom-jewelry.webp",
+        alt: "Casa Ora Miami Shopify store custom jewelry collection section",
+        label: "Custom jewelry collection",
+      },
+      {
+        src: "/images/portfolio/casa-ora-miami-fine-necklace.webp",
+        alt: "Casa Ora Miami Shopify store fine necklace collection page with filters",
+        label: "Collection page with filters",
+      },
+    ],
     heroTitle:
       "Casa Ora Miami - Shopify Jewelry Store Developed for a USA-Based Premium Jewelry Brand",
     challenge:
@@ -766,6 +780,18 @@ export const CASE_STUDY_DETAILS: Record<string, BespokeCaseStudyDetails> = {
     ],
   },
   oshuana: {
+    caseImages: [
+      {
+        src: "/images/portfolio/oshuana-homepage.webp",
+        alt: "Oshuana Shopify store homepage hero for the Oshuana Eye Bag Massager",
+        label: "Homepage hero",
+      },
+      {
+        src: "/images/portfolio/oshuana-comparison.webp",
+        alt: "Oshuana Shopify store comparison section showing why the product is better",
+        label: "Comparison section",
+      },
+    ],
     heroTitle:
       "Oshuana - Pixel-Perfect One Product Shopify Store Built from Figma to Shopify",
     challenge:
@@ -932,6 +958,18 @@ export const CASE_STUDY_DETAILS: Record<string, BespokeCaseStudyDetails> = {
     ],
   },
   "4ocean": {
+    caseImages: [
+      {
+        src: "/images/portfolio/4ocean-homepage.webp",
+        alt: "4ocean Shopify store homepage hero with ocean cleanup imagery",
+        label: "Homepage hero",
+      },
+      {
+        src: "/images/portfolio/4ocean-memberships.webp",
+        alt: "4ocean Shopify store subscription and membership section",
+        label: "Subscriptions and memberships",
+      },
+    ],
     heroTitle:
       "4ocean - Pixel-Perfect Shopify Store Built from Figma Using PageFly",
     challenge:
@@ -1102,6 +1140,18 @@ export const CASE_STUDY_DETAILS: Record<string, BespokeCaseStudyDetails> = {
     ],
   },
   "pakistan-skills-bridge-institute": {
+    caseImages: [
+      {
+        src: "/images/portfolio/psbi-lms-dashboard.webp",
+        alt: "Illustration of the Pakistan Skills Bridge Institute LMS admin dashboard",
+        label: "LMS dashboard (illustration, sample data)",
+      },
+      {
+        src: "/images/portfolio/psbi-website.webp",
+        alt: "Illustration of the Pakistan Skills Bridge Institute public website homepage",
+        label: "Public website (illustration)",
+      },
+    ],
     heroTitle:
       "Pakistan Skills Bridge Institute - Full Frontend, Backend & LMS Platform Built with Next.js and Node.js",
     challenge:
@@ -1306,6 +1356,18 @@ export const CASE_STUDY_DETAILS: Record<string, BespokeCaseStudyDetails> = {
     ],
   },
   techsolutions: {
+    caseImages: [
+      {
+        src: "/images/portfolio/techsolutions-homepage.webp",
+        alt: "TechSolutions website homepage with technology partners and services section",
+        label: "Services section",
+      },
+      {
+        src: "/images/portfolio/techsolutions-clients.webp",
+        alt: "TechSolutions website section showing public and private sector clients",
+        label: "Public and private sector clients",
+      },
+    ],
     heroTitle:
       "TechSolutions - Custom Digital Platform Built for Software, AI, Government Tenders & Workforce Services",
     challenge:

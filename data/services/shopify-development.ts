@@ -84,13 +84,13 @@ export const shopifyDevelopmentService: ServiceMeta = {
       title: 'Speed and Core Web Vitals',
       outcome: 'Cut mobile load times, stabilise layout shifts and remove render-blocking scripts so more visitors reach checkout.',
       detail: 'We audit Liquid loops, defer non-critical third-party tags, optimise responsive image sizing and benchmark LCP, INP and CLS before and after deployment.',
-      blogSlug: 'shopify-cro-checklist-2025',
+      blogSlug: 'shopify-cro-checklist',
     },
     {
       title: 'App setup, custom integrations and ongoing support',
       outcome: 'Keep your tech stack lean with vetted apps, reliable API connections and dependable monthly engineering care.',
       detail: 'From Klaviyo, subscriptions and reviews to private custom integrations and post-launch retainers, we maintain and iterate your store as you grow.',
-      blogSlug: 'shopify-app-stack-2025',
+      blogSlug: 'shopify-app-stack',
     },
   ],
   aiSection: {
@@ -264,8 +264,8 @@ export const shopifyDevelopmentService: ServiceMeta = {
   ],
   relatedPostSlugs: [
     'shopify-agency-pricing-2026',
-    'shopify-cro-checklist-2025',
-    'shopify-app-stack-2025',
+    'shopify-cro-checklist',
+    'shopify-app-stack',
   ],
   marketPaths: ['/shopify-agency-uk', '/shopify-agency-usa', '/shopify-agency-uae'],
 };

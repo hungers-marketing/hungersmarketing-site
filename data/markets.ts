@@ -114,7 +114,7 @@ const MARKET_SOURCE: LandingPageMeta[] = [
       'web-development',
       'app-development',
     ],
-    relatedPostSlugs: ['shopify-agency-pricing-2026', 'shopify-cro-checklist-2025'],
+    relatedPostSlugs: ['shopify-agency-pricing-2026', 'shopify-cro-checklist'],
     faqs: [
       { question: 'Is Hungers Marketing a UK company?', answer: 'Hungers Marketing has a registered UK office address at Office 886, 85 Dunstall Hill, Wolverhampton, WV6 0SR, and works with UK clients in pounds sterling. Our head office and delivery team are in Lahore, Pakistan, and all projects are delivered remotely with hours that overlap the UK working day.' },
       { question: 'Can you set up VAT correctly on my Shopify store?', answer: 'Yes. We configure VAT-inclusive GBP pricing, the right tax rates for your products, VAT number display and compliant order documents, and Shopify Markets for selling abroad. Tax decisions such as registration and schemes stay with you and your accountant, and we implement what they advise.' },
@@ -225,7 +225,7 @@ const MARKET_SOURCE: LandingPageMeta[] = [
       'web-development',
       'app-development',
     ],
-    relatedPostSlugs: ['google-ads-vs-meta-ads-shopify-2026', 'shopify-app-stack-2025'],
+    relatedPostSlugs: ['google-ads-vs-meta-ads-shopify-2026', 'shopify-app-stack'],
     faqs: [
       { question: 'Do you work with US-based Shopify brands?', answer: 'Yes. Most of our published case studies are US brands, including Clean + Kind, Primally Pure, Niswa Fashion, Casa Ora Miami, 4ocean, Oshuana and Perfect White Tee. We work remotely with US clients, invoice in US dollars and schedule calls in your morning to make the most of time-zone overlap.' },
       { question: 'Can you set up US sales tax in Shopify?', answer: 'Yes. We configure Shopify Tax for the states where you are registered, assign product tax codes for categories with special treatment, and display tax-exclusive prices as US shoppers expect. Where and when to register is a decision for you and your accountant, and we implement it in the store.' },

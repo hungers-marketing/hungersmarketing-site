@@ -51,6 +51,34 @@ export async function submitPublicForm({
 
   const endpoint = process.env.NEXT_PUBLIC_FORM_ENDPOINT?.trim();
 
+  // Default: our own /api/forms route emails the submission to support@ (no database).
+  if (!endpoint) {
+    const replyTo = typeof payload.email === 'string' ? payload.email : '';
+    const customerName =
+      typeof payload.fullName === 'string' ? payload.fullName : typeof payload.name === 'string' ? payload.name : '';
+    const response = await fetch('/api/forms', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({
+        formName,
+        subject: emailSubject,
+        fields: emailFields
+          .filter((f) => Boolean(f.value && String(f.value).trim()))
+          .map((f) => ({ label: f.label, value: String(f.value) })),
+        replyTo,
+        customerName,
+        pageUrl: typeof window !== 'undefined' ? window.location.href : '',
+        honeypot: honeypot || '',
+      }),
+    });
+    const data = (await response.json().catch(() => null)) as { ok?: boolean; error?: string } | null;
+    if (response.ok && data?.ok) return { mode: 'endpoint' };
+    // Mail not configured on this server yet: fall back to the visitor's email app.
+    if (response.status !== 503) {
+      throw new Error(data?.error || 'Unable to submit form. Please try again.');
+    }
+  }
+
   if (endpoint) {
     const response = await fetch(endpoint, {
       method: 'POST',

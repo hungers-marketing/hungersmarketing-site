@@ -74,7 +74,7 @@ export const webDevelopmentService: ServiceMeta = {
       title: 'Headless Shopify storefronts',
       outcome: 'Combine bespoke Next.js or Hydrogen frontend performance with Shopify checkout, inventory and order management behind the scenes.',
       detail: 'Built for brands needing custom editorial storytelling, complex product configurators or multi-site storefront architecture.',
-      blogSlug: 'shopify-cro-checklist-2025',
+      blogSlug: 'shopify-cro-checklist',
     },
     {
       title: 'WordPress and WooCommerce',
@@ -241,8 +241,8 @@ export const webDevelopmentService: ServiceMeta = {
   ],
   relatedPostSlugs: [
     'how-visibility-starts-with-digital-marketing',
-    'ecommerce-seo-2025',
-    'shopify-cro-checklist-2025',
+    'ecommerce-seo-guide',
+    'shopify-cro-checklist',
   ],
   marketPaths: ['/shopify-agency-uk', '/shopify-agency-usa', '/shopify-agency-uae'],
 };

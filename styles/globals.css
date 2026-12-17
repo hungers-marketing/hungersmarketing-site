@@ -5,6 +5,7 @@
 @import "./components/forms.css";
 @import "./components/nav.css";
 @import "./components/effects.css";
+@import "./components/hero-stack.css";
 @import "./components/prose-blog.css";
 
 @tailwind base;

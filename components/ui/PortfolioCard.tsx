@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
 import type { PortfolioItem } from "@/types";
 
 export default function PortfolioCard({
@@ -14,9 +13,9 @@ export default function PortfolioCard({
   return (
     <Link
       href={`/case-studies/${item.slug}`}
-      className="group flex h-full flex-col overflow-hidden rounded-xl border border-white/10 bg-[#121212] transition-colors duration-200 hover:border-white/25 hover:bg-[#161616]"
+      className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#121212] transition-colors hover:border-white/20"
     >
-      <div className="relative h-52 w-full overflow-hidden border-b border-white/10 bg-[#0A0A0A] sm:h-56">
+      <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#0A0A0A]">
         {item.video ? (
           <video
             src={item.video}
@@ -33,35 +32,33 @@ export default function PortfolioCard({
         ) : (
           <Image
             src={item.image}
-            alt={`${item.title} Shopify case study`}
+            alt={`${item.title} case study`}
             fill
             sizes="(max-width: 768px) 100vw, 33vw"
-            className="object-cover"
+            className="object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"
           />
         )}
-        <span className="absolute left-3 top-3 rounded-full border border-white/15 bg-[#0A0A0A]/85 px-2.5 py-1 text-[11px] font-medium text-white/85">
-          {item.category}
-        </span>
       </div>
-      <div className="flex flex-1 flex-col justify-between p-5">
-        <div>
-          <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-2">
-            <h3 className="font-display text-lg text-white transition-colors group-hover:text-brand">
-              {item.title}
-            </h3>
-            <span className="font-accent text-base font-bold text-brand shrink-0">
-              {item.metric}
+      <div className="flex flex-1 flex-col p-5 sm:p-6">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-brand">
+          {item.category}
+        </p>
+        <h3 className="mt-2 font-display text-xl text-white transition-colors group-hover:text-brand">
+          {item.title}
+        </h3>
+        {item.metricIsResult && (
+          <p className="mt-2 font-display text-2xl text-white">{item.metric}</p>
+        )}
+        <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-white/60">{item.result}</p>
+        <div className="mt-auto flex flex-wrap gap-1.5 pt-5">
+          {item.tags.slice(0, 3).map((tag) => (
+            <span
+              key={tag}
+              className="rounded-full border border-white/10 px-2.5 py-1 text-[11px] text-white/60"
+            >
+              {tag}
             </span>
-          </div>
-          <p className="mt-2 text-xs leading-relaxed text-white/65">{item.result}</p>
-        </div>
-        <div className="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-brand">
-          View case study
-          <ArrowUpRight
-            size={13}
-            className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-            aria-hidden="true"
-          />
+          ))}
         </div>
       </div>
     </Link>

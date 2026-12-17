@@ -82,7 +82,7 @@ export const performanceMarketingService: ServiceMeta = {
       title: 'Ecommerce SEO (technical, on-page and content)',
       outcome: 'Grow non-paid revenue by fixing crawl issues, structuring commercial collection pages and publishing buyer-focused content.',
       detail: 'Covers site architecture, internal linking, schema markup, collection and product metadata, Core Web Vitals signals and search-intent content briefs.',
-      blogSlug: 'ecommerce-seo-2025',
+      blogSlug: 'ecommerce-seo-guide',
     },
     {
       title: 'Klaviyo email and SMS flows',
@@ -267,7 +267,7 @@ export const performanceMarketingService: ServiceMeta = {
   relatedPostSlugs: [
     'google-ads-vs-meta-ads-shopify-2026',
     'meta-ads-creative-framework',
-    'ecommerce-seo-2025',
+    'ecommerce-seo-guide',
   ],
   marketPaths: ['/shopify-agency-uk', '/shopify-agency-usa', '/shopify-agency-uae'],
 };

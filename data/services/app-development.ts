@@ -78,7 +78,7 @@ export const appDevelopmentService: ServiceMeta = {
       title: 'Custom Shopify apps',
       outcome: 'Solve store-specific workflows that public apps cannot handle cleanly, from custom pricing and B2B portals to ERP and fulfilment syncing.',
       detail: 'Built against the Shopify Admin and Storefront APIs, App Bridge and webhooks so private functionality integrates cleanly into Shopify Admin.',
-      blogSlug: 'shopify-app-stack-2025',
+      blogSlug: 'shopify-app-stack',
     },
     {
       title: 'MVPs for startups',
@@ -246,7 +246,7 @@ export const appDevelopmentService: ServiceMeta = {
     'ecommerce-marketplace-management',
   ],
   relatedPostSlugs: [
-    'shopify-app-stack-2025',
+    'shopify-app-stack',
     'how-visibility-starts-with-digital-marketing',
   ],
   marketPaths: ['/shopify-agency-uk', '/shopify-agency-usa', '/shopify-agency-uae'],

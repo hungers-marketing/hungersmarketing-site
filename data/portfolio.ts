@@ -1,9 +1,11 @@
-import type { PortfolioItem } from "@/types";
+import type { PortfolioItem, PortfolioService } from "@/types";
 
 export const PORTFOLIO: PortfolioItem[] = [
   {
     id: "01",
     slug: "perfect-white-tee",
+    services: ['shopify', 'marketing', 'design'],
+    metricIsResult: true,
     title: "Perfect White Tee",
     category: "Full-Stack Ecommerce",
     client: "Perfect White Tee",
@@ -28,8 +30,27 @@ export const PORTFOLIO: PortfolioItem[] = [
     featured: true,
   },
   {
+    id: "10",
+    slug: "hungersgrowth",
+    services: ['web'],
+    metricIsResult: false,
+    title: "HungersGrowth",
+    category: "SaaS Platform",
+    client: "HungersGrowth (our own product)",
+    result: "All-in-one business platform for agencies and service businesses, built in-house",
+    metric: "9-Module SaaS Platform",
+    description:
+      "Our own multi-tenant SaaS platform: customers, email marketing, lead generation, finance, team, tasks, inbox, automations and meetings in one workspace, designed, built and run by Hungers Marketing.",
+    image: "/images/home/hungersgrowth-portal.webp",
+    tags: ["SaaS", "Next.js", "Node.js", "PostgreSQL", "Multi-tenant", "AI"],
+    // not featured: the homepage already has its own HungersGrowth section
+    featured: false,
+  },
+  {
     id: "02",
     slug: "clean-kind",
+    services: ['shopify', 'design'],
+    metricIsResult: true,
     title: "Clean + Kind",
     category: "Custom Shopify Build",
     client: "Clean + Kind",
@@ -57,6 +78,8 @@ export const PORTFOLIO: PortfolioItem[] = [
   {
     id: "03",
     slug: "niswa-fashion",
+    services: ['shopify', 'design'],
+    metricIsResult: true,
     title: "Niswa Fashion",
     category: "Custom Shopify Build",
     client: "Niswa Fashion",
@@ -76,6 +99,8 @@ export const PORTFOLIO: PortfolioItem[] = [
   {
     id: "04",
     slug: "casa-ora-miami",
+    services: ['shopify', 'design'],
+    metricIsResult: false,
     title: "Casa Ora Miami",
     category: "Custom Shopify Build",
     client: "Casa Ora Miami",
@@ -83,7 +108,7 @@ export const PORTFOLIO: PortfolioItem[] = [
     metric: "USA Jewelry Store Build",
     description:
       "Shopify jewelry store developed for the USA market - custom jewelry collections, fine jewelry categories, supplier linking, email marketing setup, and mobile-first product discovery.",
-    image: "/images/portfolio/casa-ora-miami.jpg",
+    image: "/images/portfolio/casa-ora-miami-custom-jewelry.webp",
     tags: [
       "Shopify Development",
       "Jewelry Store",
@@ -95,6 +120,8 @@ export const PORTFOLIO: PortfolioItem[] = [
   {
     id: "05",
     slug: "primally-pure",
+    services: ['shopify', 'design'],
+    metricIsResult: false,
     title: "Primally Pure",
     category: "Custom Shopify Build",
     client: "Primally Pure",
@@ -115,6 +142,8 @@ export const PORTFOLIO: PortfolioItem[] = [
   {
     id: "06",
     slug: "oshuana",
+    services: ['shopify', 'design'],
+    metricIsResult: false,
     title: "Oshuana",
     category: "Custom Shopify Build",
     client: "Oshuana",
@@ -123,13 +152,15 @@ export const PORTFOLIO: PortfolioItem[] = [
     metric: "Figma to PageFly Build",
     description:
       "Pixel-perfect one-product Shopify store built from Figma to Shopify using PageFly - landing page development, product page flow, mobile-first UX, trust sections, and CRO-focused CTA structure.",
-    image: "/images/portfolio/oshuana.jpg",
+    image: "/images/portfolio/oshuana-homepage.webp",
     tags: ["Figma to Shopify", "PageFly", "One Product Store", "CRO"],
     featured: true,
   },
   {
     id: "07",
     slug: "4ocean",
+    services: ['shopify', 'design'],
+    metricIsResult: false,
     title: "4ocean",
     category: "Custom Shopify Build",
     client: "4ocean",
@@ -138,13 +169,15 @@ export const PORTFOLIO: PortfolioItem[] = [
     metric: "Figma to PageFly Build",
     description:
       "Pixel-perfect Figma to Shopify PageFly build for a USA mission-led e-commerce brand - product collections, subscriptions, impact storytelling, mobile UX, reviews, newsletter capture, and CRO-focused CTA flow.",
-    image: "/images/portfolio/4ocean.jpg",
+    image: "/images/portfolio/4ocean-homepage.webp",
     tags: ["Figma to Shopify", "PageFly", "Shopify Development", "CRO"],
     featured: true,
   },
   {
     id: "08",
     slug: "pakistan-skills-bridge-institute",
+    services: ['web'],
+    metricIsResult: false,
     title: "Pakistan Skills Bridge Institute",
     category: "Custom Web Application",
     client: "Pakistan Skills Bridge Institute",
@@ -153,7 +186,7 @@ export const PORTFOLIO: PortfolioItem[] = [
     metric: "Full-Stack LMS Build",
     description:
       "Full-stack education platform and custom LMS built with Next.js and Node.js - public website, course catalog, enrollment system, admin dashboard, finance, student, teacher, class, user, and LMS management modules.",
-    image: "/images/portfolio/pakistan-skills-bridge-institute.jpg",
+    image: "/images/portfolio/psbi-lms-dashboard.webp",
     tags: [
       "Next.js",
       "Node.js",
@@ -166,6 +199,8 @@ export const PORTFOLIO: PortfolioItem[] = [
   {
     id: "09",
     slug: "techsolutions",
+    services: ['web', 'design'],
+    metricIsResult: false,
     title: "TechSolutions",
     category: "Custom Web Application",
     client: "TechSolutions",
@@ -174,7 +209,7 @@ export const PORTFOLIO: PortfolioItem[] = [
     metric: "Custom Software Platform Build",
     description:
       "Custom business platform for a software, AI, government tender, and workforce services company - high-tech frontend, service architecture, tender pages, careers flow, blogs, contact funnel, and SEO structure.",
-    image: "/images/portfolio/techsolutions.jpg",
+    image: "/images/portfolio/techsolutions-homepage.webp",
     tags: ["Next.js", "Node.js", "Custom Website", "Government Tenders", "SEO"],
     featured: true,
   },
@@ -192,3 +227,12 @@ export const PORTFOLIO_CATEGORIES = [
   "Custom Shopify Build",
   "Custom Web Application",
 ] as const;
+
+/** Service filters on the case studies page. */
+export const PORTFOLIO_SERVICE_FILTERS: { key: 'all' | PortfolioService; label: string }[] = [
+  { key: 'all', label: 'All' },
+  { key: 'shopify', label: 'Shopify development' },
+  { key: 'marketing', label: 'Performance marketing' },
+  { key: 'design', label: 'Design' },
+  { key: 'web', label: 'Web, apps and SaaS' },
+];

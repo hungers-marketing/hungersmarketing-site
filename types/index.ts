@@ -2,7 +2,7 @@ export * from './forms.types';
 export * from './components.types';
 export * from './pages.types';
 
-export interface NavLink { label: string; href: string; }
+export interface NavLink { label: string; href: string; external?: boolean; }
 
 export interface ServiceProblemItem {
   title: string;
@@ -161,12 +161,18 @@ export interface TestimonialItem {
   badge?: string;
 }
 
+export type PortfolioService = 'shopify' | 'marketing' | 'design' | 'web';
+
 export interface PortfolioItem {
   id: string;
   slug: string;
   title: string;
-  category: 'Shopify' | 'Social Media' | 'Performance Marketing' | 'Design' | 'Full-Stack Ecommerce' | 'Custom Shopify Build' | 'Custom Web Application';
+  category: 'Shopify' | 'Social Media' | 'Performance Marketing' | 'Design' | 'Full-Stack Ecommerce' | 'Custom Shopify Build' | 'Custom Web Application' | 'SaaS Platform';
   client: string;
+  /** Service groups used by the case-study filters. */
+  services?: PortfolioService[];
+  /** True when `metric` is a measured result (shown large); false for a deliverable label. */
+  metricIsResult?: boolean;
   result: string;
   metric: string;
   description: string;

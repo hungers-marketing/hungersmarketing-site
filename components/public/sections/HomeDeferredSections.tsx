@@ -4,6 +4,7 @@ import dynamic from 'next/dynamic';
 import { HOME_FAQS } from '@/data/home';
 
 const PlatformSlider = dynamic(() => import('@/components/public/sections/PlatformSlider'));
+const HungersGrowthPortalSection = dynamic(() => import('@/components/public/sections/HungersGrowthPortalSection'));
 const ServicesSection = dynamic(() => import('@/components/public/sections/ServicesSection'));
 const PortfolioPreviewSection = dynamic(() => import('@/components/public/sections/PortfolioPreviewSection'));
 const WhyHungersSection = dynamic(() => import('@/components/public/sections/WhyHungersSection'));
@@ -16,6 +17,7 @@ export default function HomeDeferredSections() {
   return (
     <>
       <PlatformSlider />
+      <HungersGrowthPortalSection />
       <ServicesSection />
       <PortfolioPreviewSection />
       <WhyHungersSection />

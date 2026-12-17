@@ -63,7 +63,7 @@ export const graphicUiUxDesignService: ServiceMeta = {
       title: 'Website and Shopify store design',
       outcome: 'Give your store a distinctive, mobile-first layout engineered around product discovery, trust proof and add-to-cart clarity.',
       detail: 'Covers homepage, collection pages, product detail pages, cart drawer and key brand templates delivered as clean, developer-ready Figma files.',
-      blogSlug: 'shopify-cro-checklist-2025',
+      blogSlug: 'shopify-cro-checklist',
     },
     {
       title: 'Figma UI/UX for web and mobile apps',
@@ -233,7 +233,7 @@ export const graphicUiUxDesignService: ServiceMeta = {
   relatedPostSlugs: [
     'brand-identity-d2c',
     'meta-ads-creative-framework',
-    'shopify-cro-checklist-2025',
+    'shopify-cro-checklist',
   ],
   marketPaths: ['/shopify-agency-uk', '/shopify-agency-usa', '/shopify-agency-uae'],
 };

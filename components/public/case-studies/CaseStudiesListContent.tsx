@@ -3,14 +3,29 @@
 import { useMemo, useState } from 'react';
 import PortfolioCard from '@/components/ui/PortfolioCard';
 import CtaBanner from '@/components/public/sections/CtaBanner';
-import { PORTFOLIO, PORTFOLIO_CATEGORIES } from '@/data/portfolio';
+import CaseStudyFeatured from '@/components/public/case-studies/CaseStudyFeatured';
+import { PORTFOLIO, PORTFOLIO_SERVICE_FILTERS } from '@/data/portfolio';
+import { SITE_STATS } from '@/constants/stats';
+import type { PortfolioService } from '@/types';
+
+type FilterKey = (typeof PORTFOLIO_SERVICE_FILTERS)[number]['key'];
+
+const FEATURED_SLUG = 'perfect-white-tee';
+const RESULTS = [SITE_STATS.brands, SITE_STATS.adSpend, SITE_STATS.retention, SITE_STATS.roas];
+
+const COUNTS = PORTFOLIO_SERVICE_FILTERS.reduce<Record<string, number>>((acc, f) => {
+  acc[f.key] = f.key === 'all' ? PORTFOLIO.length : PORTFOLIO.filter((p) => p.services?.includes(f.key as PortfolioService)).length;
+  return acc;
+}, {});
 
 export default function CaseStudiesListContent() {
-  const [filter, setFilter] = useState<typeof PORTFOLIO_CATEGORIES[number]>('All');
-  const filtered = useMemo(
-    () => (filter === 'All' ? PORTFOLIO : PORTFOLIO.filter((p) => p.category === filter)),
-    [filter],
-  );
+  const [filter, setFilter] = useState<FilterKey>('all');
+
+  const featured = filter === 'all' ? PORTFOLIO.find((p) => p.slug === FEATURED_SLUG) : undefined;
+  const grid = useMemo(() => {
+    const list = filter === 'all' ? PORTFOLIO : PORTFOLIO.filter((p) => p.services?.includes(filter as PortfolioService));
+    return featured ? list.filter((p) => p.slug !== featured.slug) : list;
+  }, [filter, featured]);
 
   return (
     <>
@@ -26,21 +41,44 @@ export default function CaseStudiesListContent() {
         </div>
       </section>
 
-      <section className="py-12">
+      <section className="pb-12">
         <div className="container-max">
-          <div className="flex flex-wrap gap-2 justify-center mb-10">
-            {PORTFOLIO_CATEGORIES.map((category) => (
-              <button
-                key={category}
-                onClick={() => setFilter(category)}
-                className={`px-4 py-2 rounded-full text-sm font-medium transition-colors ${filter === category ? 'bg-brand text-white shadow-lg shadow-brand/30' : 'bg-white/5 text-white/70 border border-white/10 hover:bg-white/10'}`}
+          {featured && <CaseStudyFeatured item={featured} />}
+
+          <dl className={`grid grid-cols-2 border-y border-white/10 lg:grid-cols-4 ${featured ? 'mt-12' : ''}`}>
+            {RESULTS.map((r, i) => (
+              <div
+                key={r.label}
+                className={`px-4 py-6 text-center ${i % 2 === 1 ? 'border-l border-white/10' : ''} ${i === 2 ? 'lg:border-l lg:border-white/10' : ''} ${i > 1 ? 'border-t border-white/10 lg:border-t-0' : ''}`}
               >
-                {category}
+                <dd className="font-display text-3xl text-white sm:text-4xl">{r.display}</dd>
+                <dt className="mt-1 text-xs text-white/55 sm:text-sm">{r.label}</dt>
+              </div>
+            ))}
+          </dl>
+
+          <div className="mt-12 flex flex-wrap gap-2" role="tablist" aria-label="Filter case studies by service">
+            {PORTFOLIO_SERVICE_FILTERS.map((f) => (
+              <button
+                key={f.key}
+                type="button"
+                role="tab"
+                aria-selected={filter === f.key}
+                onClick={() => setFilter(f.key)}
+                className={`rounded-full px-4 py-2 text-sm font-medium transition-colors ${
+                  filter === f.key ? 'bg-brand text-white' : 'border border-white/10 bg-white/5 text-white/70 hover:bg-white/10'
+                }`}
+              >
+                {f.label}
+                <span className={`ml-1.5 text-xs ${filter === f.key ? 'text-white/80' : 'text-white/40'}`}>{COUNTS[f.key]}</span>
               </button>
             ))}
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-            {filtered.map((item, index) => <PortfolioCard key={item.id} item={item} index={index} />)}
+
+          <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {grid.map((item, index) => (
+              <PortfolioCard key={item.id} item={item} index={index} />
+            ))}
           </div>
         </div>
       </section>

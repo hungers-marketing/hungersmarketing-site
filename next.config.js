@@ -15,6 +15,9 @@ const permanentRedirects = [
   ['/services/shopify-seo', '/services/performance-marketing'],
   ['/services/shopify-support-maintenance', '/services/shopify-development'],
   ['/services/shopify-audit', '/services/shopify-development'],
+  ['/blog/shopify-cro-checklist-2025', '/blog/shopify-cro-checklist'],
+  ['/blog/shopify-app-stack-2025', '/blog/shopify-app-stack'],
+  ['/blog/ecommerce-seo-2025', '/blog/ecommerce-seo-guide'],
 ];
 
 /** @type {import('next').NextConfig} */
